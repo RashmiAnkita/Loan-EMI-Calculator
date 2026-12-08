@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Loan EMI Calculator
 
 A responsive React + Vite loan EMI calculator. Users can enter a loan amount, annual interest rate and tenure to see the estimated monthly EMI, total interest and total repayment.
@@ -39,3 +40,7 @@ At 0% interest, EMI is `P / n`.
 ## Notes
 
 This is an educational estimate, not a loan offer. Actual lender calculations may include fees, rate changes, insurance or other terms.
+=======
+# Loan-EMI-Calculator
+Building a small loan EMI calculator as a web component with React and inputs for amount, interest rate and tenure, input validation, and a monthly EMI plus total interest output.
+>>>>>>> 9000ae0bb1af58e442f398a69a78c06ee46da8b1
